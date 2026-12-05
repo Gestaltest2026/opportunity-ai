@@ -1,6 +1,6 @@
 # User #1 Curated Opportunity Watchlist Report
 
-Generated at: 2026-12-05T07:58:16.716Z
+Generated at: 2026-12-05T20:38:35.905Z
 Applicant: applicant-001
 
 ## Scope
@@ -12,14 +12,14 @@ This report monitors a small, human-curated set of high-trust opportunity source
 | Metric | Count |
 | --- | ---: |
 | Total sources | 53 |
-| Attempted sources | 14 |
-| Skipped: not due | 39 |
+| Attempted sources | 3 |
+| Skipped: not due | 50 |
 | Skipped: disabled | 0 |
 | Skipped: run limit | 0 |
 | First observations | 0 |
-| Changed sources | 2 |
-| Unchanged sources | 10 |
-| Failed sources | 2 |
+| Changed sources | 0 |
+| Unchanged sources | 3 |
+| Failed sources | 0 |
 
 ## First Observations
 
@@ -27,13 +27,11 @@ This report monitors a small, human-curated set of high-trust opportunity source
 
 ## Changed Sources
 
-- peo-program-for-continuing-education
-- peo-pce-eligibility-process
+- None
 
 ## Failed Sources
 
-- florida-osfa-financial-aid-scholarships: Source fetch failed: 403 Forbidden
-- careeronestop-scholarship-finder: Source fetch failed: 403 Forbidden
+- None
 
 ## High-Relevance Actionable Sources
 
