@@ -1,6 +1,6 @@
 # User #1 Curated Opportunity Watchlist Report
 
-Generated at: 2026-12-16T21:11:11.711Z
+Generated at: 2026-12-17T06:02:36.766Z
 Applicant: applicant-001
 
 ## Scope
@@ -12,14 +12,14 @@ This report monitors a small, human-curated set of high-trust opportunity source
 | Metric | Count |
 | --- | ---: |
 | Total sources | 53 |
-| Attempted sources | 3 |
-| Skipped: not due | 50 |
+| Attempted sources | 0 |
+| Skipped: not due | 53 |
 | Skipped: disabled | 0 |
 | Skipped: run limit | 0 |
 | First observations | 0 |
 | Changed sources | 0 |
-| Unchanged sources | 2 |
-| Failed sources | 1 |
+| Unchanged sources | 0 |
+| Failed sources | 0 |
 
 ## First Observations
 
@@ -31,7 +31,7 @@ This report monitors a small, human-curated set of high-trust opportunity source
 
 ## Failed Sources
 
-- fgcu-foundation-scholarships-official: Source fetch failed: 502 Bad Gateway
+- None
 
 ## High-Relevance Actionable Sources
 
