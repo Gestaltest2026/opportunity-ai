@@ -1,6 +1,6 @@
 # Strict Eligibility Gate v0
 
-Generated at: 2026-12-20T12:32:13.081Z
+Generated at: 2026-12-20T21:43:11.559Z
 Applicant: applicant-001
 
 ## Rule
