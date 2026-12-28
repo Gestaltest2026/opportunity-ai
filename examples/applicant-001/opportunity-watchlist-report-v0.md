@@ -1,6 +1,6 @@
 # User #1 Curated Opportunity Watchlist Report
 
-Generated at: 2026-12-28T06:51:40.161Z
+Generated at: 2026-12-28T22:37:35.806Z
 Applicant: applicant-001
 
 ## Scope
@@ -12,14 +12,14 @@ This report monitors a small, human-curated set of high-trust opportunity source
 | Metric | Count |
 | --- | ---: |
 | Total sources | 53 |
-| Attempted sources | 2 |
-| Skipped: not due | 51 |
+| Attempted sources | 13 |
+| Skipped: not due | 40 |
 | Skipped: disabled | 0 |
 | Skipped: run limit | 0 |
 | First observations | 0 |
-| Changed sources | 0 |
-| Unchanged sources | 2 |
-| Failed sources | 0 |
+| Changed sources | 1 |
+| Unchanged sources | 8 |
+| Failed sources | 4 |
 
 ## First Observations
 
@@ -27,11 +27,14 @@ This report monitors a small, human-curated set of high-trust opportunity source
 
 ## Changed Sources
 
-- None
+- community-foundation-cape-coral-scholarships
 
 ## Failed Sources
 
-- None
+- collier-scholarship-connector: fetch failed
+- federal-pell-grant-studentaid-official: fetch failed
+- federal-student-aid-fafsa-official: fetch failed
+- nala-certification-exam-scholarship: Source fetch failed: 404 Not Found
 
 ## High-Relevance Actionable Sources
 
