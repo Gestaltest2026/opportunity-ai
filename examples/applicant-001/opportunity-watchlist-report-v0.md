@@ -1,6 +1,6 @@
 # User #1 Curated Opportunity Watchlist Report
 
-Generated at: 2026-12-31T06:41:32.085Z
+Generated at: 2026-12-31T19:57:00.284Z
 Applicant: applicant-001
 
 ## Scope
@@ -12,13 +12,13 @@ This report monitors a small, human-curated set of high-trust opportunity source
 | Metric | Count |
 | --- | ---: |
 | Total sources | 53 |
-| Attempted sources | 0 |
-| Skipped: not due | 53 |
+| Attempted sources | 5 |
+| Skipped: not due | 48 |
 | Skipped: disabled | 0 |
 | Skipped: run limit | 0 |
 | First observations | 0 |
-| Changed sources | 0 |
-| Unchanged sources | 0 |
+| Changed sources | 1 |
+| Unchanged sources | 4 |
 | Failed sources | 0 |
 
 ## First Observations
@@ -27,7 +27,7 @@ This report monitors a small, human-curated set of high-trust opportunity source
 
 ## Changed Sources
 
-- None
+- fgcu-scholarship-application-portal
 
 ## Failed Sources
 
@@ -38,7 +38,7 @@ This report monitors a small, human-curated set of high-trust opportunity source
 | Source | Status | Actionability | Verification policy | Last observed signals |
 | --- | --- | --- | --- | --- |
 | fgcu-foundation-scholarships-official | closed | watch_next_cycle | official_source_required | signal_hits=foundation scholarship, financial need, academic achievement, FAFSA; deadline_text=Deadline - March 1st Final Deadline Extended for 2026-2027 APPLY HERE Details about 2027–2028 Foundation Scholarships will be available in January 2; amount_text=$6 |
-| fgcu-scholarship-application-portal | recurring | watch_next_cycle | official_source_required | signal_hits=FAFSA, academic achievement, financial need, major of study; deadline_text=deadline - March 1, 2026 Final deadline - December 30, 2026 FGCU foundation scholarships are awarded annually based on academic achievement, financi |
+| fgcu-scholarship-application-portal | recurring | watch_next_cycle | official_source_required | signal_hits=none |
 | fgcu-transfer-aid-official | unknown | needs_verification | official_source_required | signal_hits=transfer scholarship, transfer student; deadline_text=apply by January 1 of each year will be given priority |
 | fgcu-admissions-scholarships-waivers | recurring | needs_verification | official_source_required | signal_hits=transfer scholarship, admissions scholarship, tuition waiver, transfer student, GPA, AA degree, Florida resident, academic achievement; deadline_text=Application Deadlines Transfer Student Specialized Admissions Programs Admission Forms Non-Degree Student Admissions Returning Student Admissions International; amount_text=$10,000 |
 | patsy-mink-education-support-award | unknown | needs_verification | official_source_required | signal_hits=education support award, scholarship, grant, woman, mother, full time enrollment; deadline_text=deadlines; amount_text=$5000 |
